@@ -1,0 +1,50 @@
+name: Bug report
+description: Report a problem in a repository owned by cyberpeacemaker.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug.
+
+        Do not use this form for security vulnerabilities. Follow the [security policy](https://github.com/cyberpeacemaker/.github/blob/main/SECURITY.md) instead.
+  - type: input
+    id: repository
+    attributes:
+      label: Repository
+      description: Which repository is affected?
+      placeholder: cyberpeacemaker/example
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the steps someone else can follow to see the problem.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Optional. Include operating system, tool versions, or other context that helps reproduce the problem.
+    validations:
+      required: false
+  - type: checkboxes
+    id: conduct
+    attributes:
+      label: Code of Conduct
+      options:
+        - label: I agree to follow the [Code of Conduct](https://github.com/cyberpeacemaker/.github/blob/main/CODE_OF_CONDUCT.md).
+          required: true
