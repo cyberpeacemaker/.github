@@ -19,9 +19,9 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
 ## Current status
 
 - **Current phase:** `P2`
-- **Overall:** P1 is done. The personal-account README and GitHub description are on the live public repo. Next is default community health files.
-- **Last updated:** 2026-12-30 — marked P1 done after README `8cf9b5b` landed on `origin/main` and the live description and PUBLIC visibility were re-verified.
-- **Workspace:** Public `cyberpeacemaker/.github` on `main` with `LICENSE`, rewritten `README.md`, and `ROADMAP.md`. Local clone is `C:\Users\ydnaa\Documents\Github\.github`. The README on `origin/main` documents the personal-account SSOT map and later-template rule. The live GitHub description is `Personal-account home for default community files, issue/PR templates, and reusable workflows.` The repo is still public. The account is a personal user. The profile README already lives in `cyberpeacemaker/cyberpeacemaker`. No GitHub template repository exists. Community health files, issue templates, and reusable workflows are not added yet.
+- **Overall:** P1 is done. The public README was later shortened: keep it concise, and do not mention `ROADMAP.md` there. Next is default community health files.
+- **Last updated:** 2026-12-30 — shortened the public README and recorded that `ROADMAP.md` stays out of it.
+- **Workspace:** Public `cyberpeacemaker/.github` on `main` with `LICENSE`, shortened `README.md`, and `ROADMAP.md`. Local clone is `C:\Users\ydnaa\Documents\Github\.github`. The public README stays short and does not mention `ROADMAP.md`. The live GitHub description is `Personal-account home for default community files, issue/PR templates, and reusable workflows.` The repo is still public. The account is a personal user. The profile README already lives in `cyberpeacemaker/cyberpeacemaker`. No GitHub template repository exists. Community health files, issue templates, and reusable workflows are not added yet.
 - **Phase count:** 7. Within the usual 3 to 7 range.
 - **If a different count is used:** Seven phases because the template repo and profile README live outside this workspace.
 
@@ -69,6 +69,7 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
   - `LICENSE`, workflows, `dependabot.yml`, and `CODEOWNERS` in this repo are not account defaults.
   - Default community files apply to every owned repo that lacks its own file, including private work repos and owned forks.
   - Workflows in this repo are callable SSOT. They do not auto-run on other repos.
+  - After P1, the user asked to keep the public README short. `ROADMAP.md` is a working plan for building this repo and must not be mentioned in `README.md`.
   - Remaining work if this phase stops `in_progress`: none.
 
 ### P2 — Default community health files
@@ -80,7 +81,7 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
   - Use Contributor Covenant for `CODE_OF_CONDUCT.md`, with enforcement contact `a47u0905@gmail.com`.
   - Write one static `SECURITY.md` that covers both destination types: use GitHub private vulnerability reporting when that public repo has it enabled, and use `a47u0905@gmail.com` when private reporting is unavailable, including on private repos.
   - Enable private vulnerability reporting on `.github` only.
-  - List the four files in `README.md`.
+  - List the four files in `README.md`. Keep that README concise. Do not mention `ROADMAP.md` in it.
 - **Out of scope:**
   - `FUNDING.yml`, Discussions, `ACCESSIBILITY.md`, and `VULNERABILITY_REPORT.yml`.
   - Issue and pull request templates.
@@ -96,7 +97,7 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
   - Public contact already on the resume and GitHub profile: `a47u0905@gmail.com`.
   - Private vulnerability reporting is public-repo only and is currently disabled on `.github`. Default `SECURITY.md` is also shown on private destination repos, so the file cannot switch text by destination visibility.
   - Supported locations: root, `.github/`, or `docs/` for these four files.
-  - P1 is done. `README.md` on `origin/main` already documents the SSOT map. P2 should list the four community files in that README after they are added.
+  - P1 is done. Keep the public README concise. Do not mention `ROADMAP.md` in `README.md`. P2 should list the four community files in that README after they are added.
   - Remaining work if this phase stops `in_progress`.
 
 ### P3 — Issue and PR templates
@@ -155,7 +156,7 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
   - Include README, MIT `LICENSE`, and thin callers for `python-ci` and `node-ci` with least-privilege `permissions`.
   - Mark the repository as a template.
   - Keep unmatched CI skipping so Python, Node, and HTML/static starters stay green.
-  - In this repo's README, record the later growth rule for extra templates such as learning notes, small apps, or CTF.
+  - In this repo's README, keep the later-template rule concise: starter files and thin callers only; CI logic stays in `.github`. Do not mention `ROADMAP.md`.
   - Generate `repo-template-check`, confirm a GitHub Actions run completes successfully, then delete that check repo unless the user asks to keep it.
 - **Out of scope:**
   - Copying community health files into the template.
@@ -205,7 +206,7 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
   - While signed in, on a repo with no local community files, such as `inf-resume` or `sn-books`, confirm default SECURITY, CONTRIBUTING, and issue and pull request templates appear. Use Community standards or the new-issue and new-pull-request forms.
   - Record known overrides, such as `blog` already having `.github/PULL_REQUEST_TEMPLATE.md`.
   - Confirm a template-generated repo's callers resolve to the reusable workflows.
-  - Document how existing repos can add thin callers later.
+  - Document how existing repos can add thin callers later. Keep README additions concise. Do not mention `ROADMAP.md` in `README.md`.
   - Document how a later specialized template should be added: new GitHub template repo, starter files for that project type, same thin callers pointing at `.github` reusable workflows.
 - **Out of scope:**
   - Mass update of existing private or public repos.
@@ -213,7 +214,7 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
   - Creating extra specialized templates.
 - **Done when:**
   - The live inheritance and caller checks have been run and recorded.
-  - Verification notes are in the `.github` README on `origin/main`.
+  - Verification notes are in the `.github` README on `origin/main`. Those notes stay concise and do not mention `ROADMAP.md`.
   - This roadmap is marked complete.
   - This phase is marked `done`.
 - **Context the next agent needs:**
@@ -229,7 +230,8 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
 - `workflow-templates/` stays optional because official docs describe it as an organization feature.
 - Local clone path is `C:\Users\ydnaa\Documents\Github\.github`. The earlier nested clone is gone.
 - Multiple GitHub template repos are a later growth path after the general template works.
-- `ROADMAP.md` is a working plan in this public repo. It is not a community health default.
+- `ROADMAP.md` is a working plan used to build this repo. It is not part of the public README, and later phases must not add it there.
+- The public `README.md` should stay short: SSOT map, inheritance, what is not inherited, and the later-template rule.
 
 ## Starter prompt
 
