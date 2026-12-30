@@ -19,9 +19,10 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
 ## Current status
 
 - **Current phase:** `P3`
-- **Overall:** P1 and P2 are done. Default community health files are on `origin/main`. Next is issue and pull request templates.
-- **Last updated:** 2026-12-30 — finished P2 default community health files.
-- **Workspace:** Public `cyberpeacemaker/.github` on `main` with `LICENSE`, shortened `README.md`, `ROADMAP.md`, root `SECURITY.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SUPPORT.md`, `CONTACT.md`, and `scripts/update-contact-md-from-github-profile.ps1`. Local clone is `C:\Users\ydnaa\Documents\Github\.github`. The public README stays short, lists the four community files, and does not mention `ROADMAP.md`. Public contact lives in `CONTACT.md`. Private vulnerability reporting is enabled on `.github`. The live GitHub description is `Personal-account home for default community files, issue/PR templates, and reusable workflows.` The repo is still public. The account is a personal user. The profile README already lives in `cyberpeacemaker/cyberpeacemaker`. No GitHub template repository exists. Issue templates and reusable workflows are not added yet.
+- **Overall:** P1 and P2 are done. P3 is in progress: default issue and pull request templates are on `roadmap/dotgithub-ssot` and still need to land on `origin/main`.
+- **Last updated:** 2026-12-30 — kept public bug and feature forms, and moved epic/story/task tracking to issue types, sub-issues, and the later skill.
+- **Workspace:** Public `cyberpeacemaker/.github`. Local clone is `C:\Users\ydnaa\Documents\Github\.github`. Working branch is `roadmap/dotgithub-ssot`. Default community files remain on `origin/main`. Local P3 files are `.github/ISSUE_TEMPLATE/bug_report.yml`, `.github/ISSUE_TEMPLATE/feature_request.yml`, `.github/ISSUE_TEMPLATE/config.yml`, and `.github/PULL_REQUEST_TEMPLATE.md`. Those templates set no labels. `CONTRIBUTING.md` points at the bug and feature templates. The public README stays short and does not mention `ROADMAP.md`. Public contact lives in `CONTACT.md`. Private vulnerability reporting is enabled on `.github`. The live GitHub description is `Personal-account home for default community files, issue/PR templates, and reusable workflows.` The repo is still public. The account is a personal user. The profile README already lives in `cyberpeacemaker/cyberpeacemaker`. No GitHub template repository exists. Reusable workflows are not added yet. The issue-driven agent skill is a separate later session and is not stored in this repo.
+- **Branch:** `roadmap/dotgithub-ssot`
 - **Phase count:** 7. Within the usual 3 to 7 range.
 - **If a different count is used:** Seven phases because the template repo and profile README live outside this workspace.
 
@@ -31,7 +32,7 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
 | --- | --- | --- |
 | P1 | Foundation of cyberpeacemaker/.github | done |
 | P2 | Default community health files | done |
-| P3 | Issue and PR templates | pending |
+| P3 | Issue and PR templates | in_progress |
 | P4 | Reusable workflow SSOT | pending |
 | P5 | One general GitHub template repository | pending |
 | P6 | Profile README refresh | pending |
@@ -107,16 +108,18 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
 
 ### P3 — Issue and PR templates
 
-- **Status:** pending
+- **Status:** in_progress
 - **Objective:** Owned repos without their own templates inherit default bug, feature, and pull request templates from this repo.
 - **In scope:**
   - Add a bug report template, a feature request template, and `.github/ISSUE_TEMPLATE/config.yml`.
-  - Add `.github/PULL_REQUEST_TEMPLATE.md`.
+  - Add `.github/PULL_REQUEST_TEMPLATE.md` with a `Closes #` line and a short checklist.
   - Prefer templates with no labels. If a label is set, use only default labels `bug` and `enhancement`.
+  - Keep `CONTRIBUTING.md`, `SUPPORT.md`, and `README.md` as short human docs that point at the templates. Do not add an agent SOP to this repo.
 - **Out of scope:**
   - Custom labels that destination repos may not have.
   - Discussion category forms.
   - Copying these templates into other repos.
+  - Creating the issue-driven agent skill.
 - **Done when:**
   - The issue templates, config, and pull request template are on `origin/main`.
   - This phase is marked `done`.
@@ -126,7 +129,14 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
   - If a destination repo defines its own valid issue templates or issue template config, none of the default issue templates apply.
   - If an issue template sets a label, that label must exist in this `.github` repo and in destination repos. Default labels `bug` and `enhancement` already exist here.
   - `blog` already has `.github/PULL_REQUEST_TEMPLATE.md`, so it will keep its own pull request template.
-  - Remaining work if this phase stops `in_progress`.
+  - Local P3 files use GitHub issue forms with no labels: `.github/ISSUE_TEMPLATE/bug_report.yml`, `.github/ISSUE_TEMPLATE/feature_request.yml`, `.github/ISSUE_TEMPLATE/config.yml`, and `.github/PULL_REQUEST_TEMPLATE.md`.
+  - The user chose a split: this repo holds public GitHub resources; a later personal skill will hold the issue-driven agent SOP and should reference these templates instead of copying them.
+  - Public forms are for outsiders: bug reports and feature requests. Internal tracking uses GitHub issue types Task, Bug, and Feature, plus sub-issues for epic/story/task scope.
+  - Issues can stay brief. High-level context is optional help so someone else can catch up. The detailed plan can stay local. User-story wording is a description style, not an issue type.
+  - `CONTRIBUTING.md` points at the templates. The bug checklist lives only in `bug_report.yml`.
+  - `config.yml` keeps blank issues enabled and adds contact links to the default `SECURITY.md`, `SUPPORT.md`, and `CODE_OF_CONDUCT.md`.
+  - GitHub uses issue and pull request templates from the default branch only.
+  - Remaining work if this phase stops `in_progress`: land the P3 files on `origin/main`, verify they are on the remote default branch, then mark this phase `done`.
 
 ### P4 — Reusable workflow SSOT
 
@@ -239,6 +249,7 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
 - Multiple GitHub template repos are a later growth path after the general template works.
 - `ROADMAP.md` is a working plan used to build this repo. It is not part of the public README, and later phases must not add it there.
 - The public `README.md` should stay short: SSOT map, inheritance, what is not inherited, the later-template rule, and the community defaults list.
+- Issue-driven agent planning belongs in a separate skill. This repo provides public bug and feature templates, the pull request template, and short human docs those workflows can use.
 - Public contact SSOT is `CONTACT.md`. Community files link to it. Refresh it from the GitHub public profile with `scripts/update-contact-md-from-github-profile.ps1`.
 
 ## Starter prompt
@@ -246,11 +257,11 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
 Copy this into the next session. Replace the goal and phase id. Do not paste the full phase brief here.
 
 ```
-Read ROADMAP.md. Goal: personal cyberpeacemaker/.github SSOT for community defaults, templates, and reusable workflows, plus one general template repo and a profile README refresh. Current phase: P3. Execute only that phase, then update ROADMAP.md before stopping.
+Read ROADMAP.md. Goal: personal cyberpeacemaker/.github SSOT for community defaults, templates, and reusable workflows, plus one general template repo and a profile README refresh. Current phase: P3. Stay on the recorded branch. Execute only that phase, then update ROADMAP.md and commit before stopping.
 ```
 
 When a later session continues, rewrite only the phase id (and the goal if the user changed it):
 
 ```
-Read ROADMAP.md. Goal: personal cyberpeacemaker/.github SSOT for community defaults, templates, and reusable workflows, plus one general template repo and a profile README refresh. Current phase: P3. Execute only that phase, then update ROADMAP.md before stopping.
+Read ROADMAP.md. Goal: personal cyberpeacemaker/.github SSOT for community defaults, templates, and reusable workflows, plus one general template repo and a profile README refresh. Current phase: P3. Stay on the recorded branch. Execute only that phase, then update ROADMAP.md and commit before stopping.
 ```

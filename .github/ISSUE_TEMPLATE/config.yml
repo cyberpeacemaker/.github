@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/cyberpeacemaker/.github/blob/main/SECURITY.md
+    about: Report vulnerabilities privately. Do not open a public issue.
+  - name: Support
+    url: https://github.com/cyberpeacemaker/.github/blob/main/SUPPORT.md
+    about: Usage questions, bugs, and other help.
+  - name: Code of conduct
+    url: https://github.com/cyberpeacemaker/.github/blob/main/CODE_OF_CONDUCT.md
+    about: Report conduct concerns using the contact in the code of conduct.

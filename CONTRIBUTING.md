@@ -12,18 +12,16 @@ Do not open a public issue for a vulnerability. Follow [SECURITY.md](SECURITY.md
 
 ## Issues
 
-Use issues for bugs and feature requests when issues are enabled on the repository. Include:
+Use issues when they are enabled on the repository. Prefer the issue templates for bugs and feature requests.
 
-- What you expected
-- What happened
-- Steps to reproduce, if it is a bug
-- The repository, version, or commit if you know it
+Issues can stay brief. When it helps someone else catch up, add a little high-level context.
 
 ## Pull requests
 
 1. Fork the repository if you do not have write access.
 2. Make a focused change.
 3. Open a pull request that describes the change and why it is needed.
-4. Keep the pull request limited to one concern when you can.
+4. If the pull request finishes an issue, put `Closes #<number>` in the description.
+5. Keep the pull request limited to one concern when you can.
 
 Repository-specific setup, tests, and release steps live in that repository. Follow them when they exist.
