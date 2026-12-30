@@ -19,9 +19,9 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
 ## Current status
 
 - **Current phase:** `P1`
-- **Overall:** Roadmap written. No phase has started. Review corrections are recorded. Waiting for `roadmap next`.
-- **Last updated:** 2026-12-30 — dropped the closed community-file PR from this plan; waiting for `roadmap next`.
-- **Workspace:** Public `cyberpeacemaker/.github` on `main` with `LICENSE`, `README.md`, and `ROADMAP.md`. Local clone is `C:\Users\ydnaa\Documents\Github\.github`. Commit `91a9918` already dropped the organization-profile wording from `README.md`; the README is still a stub. The GitHub description still says `Default community health files, issue/PR templates, and organization profile for cyberpeacemaker.` The account is a personal user. The profile README already lives in `cyberpeacemaker/cyberpeacemaker`. No GitHub template repository exists.
+- **Overall:** P1 is in progress. The README rewrite is local. The live GitHub description is updated. Persist to `origin/main` is waiting for confirmation.
+- **Last updated:** 2026-12-30 — rewrote the local README and updated the live GitHub description; waiting to persist.
+- **Workspace:** Public `cyberpeacemaker/.github` on `main` with `LICENSE`, `README.md`, and `ROADMAP.md`. Local clone is `C:\Users\ydnaa\Documents\Github\.github`. HEAD is `e7e86dd`. Local `README.md` now describes the personal-account SSOT map and later-template rule; that README is not on `origin/main` yet. The live GitHub description is `Personal-account home for default community files, issue/PR templates, and reusable workflows.` The repo is still public. The account is a personal user. The profile README already lives in `cyberpeacemaker/cyberpeacemaker`. No GitHub template repository exists.
 - **Phase count:** 7. Within the usual 3 to 7 range.
 - **If a different count is used:** Seven phases because the template repo and profile README live outside this workspace.
 
@@ -29,7 +29,7 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
 
 | Id | Title | Status |
 | --- | --- | --- |
-| P1 | Foundation of cyberpeacemaker/.github | pending |
+| P1 | Foundation of cyberpeacemaker/.github | in_progress |
 | P2 | Default community health files | pending |
 | P3 | Issue and PR templates | pending |
 | P4 | Reusable workflow SSOT | pending |
@@ -41,7 +41,7 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
 
 ### P1 — Foundation of cyberpeacemaker/.github
 
-- **Status:** pending
+- **Status:** in_progress
 - **Objective:** This repo describes a personal-account `.github` SSOT accurately, stays public, and records how templates and the profile repo fit around it.
 - **In scope:**
   - Rewrite `README.md` for a personal account: defaults, templates, reusable workflows, inheritance blast radius, and what is not inherited.
@@ -69,7 +69,8 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
   - `LICENSE`, workflows, `dependabot.yml`, and `CODEOWNERS` in this repo are not account defaults.
   - Default community files apply to every owned repo that lacks its own file, including private work repos and owned forks.
   - Workflows in this repo are callable SSOT. They do not auto-run on other repos.
-  - Remaining work if this phase stops `in_progress`.
+  - Live GitHub description update succeeded on 2026-12-30: `Personal-account home for default community files, issue/PR templates, and reusable workflows.` Visibility remains PUBLIC.
+  - Remaining work if this phase stops `in_progress`: commit and push the rewritten `README.md` and this file to `origin/main`, then re-verify the remote README, live description, and PUBLIC visibility before marking P1 `done`.
 
 ### P2 — Default community health files
 
