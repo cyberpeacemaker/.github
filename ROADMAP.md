@@ -19,9 +19,9 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
 ## Current status
 
 - **Current phase:** `P1`
-- **Overall:** Roadmap written. No phase has started.
-- **Last updated:** 2026-12-30 — created the roadmap; waiting for `roadmap next`.
-- **Workspace:** Public `cyberpeacemaker/.github` on `main` with `README.md` and `LICENSE` only. The README still mentions an organization profile. The account is a personal user. The profile README already lives in `cyberpeacemaker/cyberpeacemaker`. No GitHub template repository exists.
+- **Overall:** Roadmap written. No phase has started. Review corrections are recorded. Waiting for `roadmap next`.
+- **Last updated:** 2026-12-30 — dropped the closed community-file PR from this plan; waiting for `roadmap next`.
+- **Workspace:** Public `cyberpeacemaker/.github` on `main` with `LICENSE`, `README.md`, and `ROADMAP.md`. Local clone is `C:\Users\ydnaa\Documents\Github\.github`. Commit `91a9918` already dropped the organization-profile wording from `README.md`; the README is still a stub. The GitHub description still says `Default community health files, issue/PR templates, and organization profile for cyberpeacemaker.` The account is a personal user. The profile README already lives in `cyberpeacemaker/cyberpeacemaker`. No GitHub template repository exists.
 - **Phase count:** 7. Within the usual 3 to 7 range.
 - **If a different count is used:** Seven phases because the template repo and profile README live outside this workspace.
 
@@ -56,14 +56,18 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
   - Putting a personal profile README in `.github/profile/README.md`.
 - **Done when:**
   - The README and GitHub description are accurate for a personal account.
+  - The README documents the SSOT map and the later-template rule.
   - The repo is still public.
   - Those changes are on `origin/main`.
   - This phase is marked `done` in the phase list and in this section.
 - **Context the next agent needs:**
   - Account login is `cyberpeacemaker`, a personal user, not an organization.
   - Remote is `https://github.com/cyberpeacemaker/.github`.
+  - Local clone is `C:\Users\ydnaa\Documents\Github\.github`.
+  - Current `README.md` is a stub after commit `91a9918`. The GitHub description still claims an organization profile.
+  - Updating the repository description needs permission to edit repository metadata. If that update is blocked, record the failure in this file and leave P1 `in_progress`.
   - `LICENSE`, workflows, `dependabot.yml`, and `CODEOWNERS` in this repo are not account defaults.
-  - Default community files apply to every owned repo that lacks its own file, including private work repos.
+  - Default community files apply to every owned repo that lacks its own file, including private work repos and owned forks.
   - Workflows in this repo are callable SSOT. They do not auto-run on other repos.
   - Remaining work if this phase stops `in_progress`.
 
@@ -74,20 +78,23 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
 - **In scope:**
   - Add `SECURITY.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and `SUPPORT.md` in English, in a GitHub-supported location.
   - Use Contributor Covenant for `CODE_OF_CONDUCT.md`, with enforcement contact `a47u0905@gmail.com`.
-  - In `SECURITY.md`, tell public repos to use GitHub private vulnerability reporting, and tell private repos to use the same public email.
-  - Enable private vulnerability reporting on public repos where it applies, starting with `.github`.
+  - Write one static `SECURITY.md` that covers both destination types: use GitHub private vulnerability reporting when that public repo has it enabled, and use `a47u0905@gmail.com` when private reporting is unavailable, including on private repos.
+  - Enable private vulnerability reporting on `.github` only.
   - List the four files in `README.md`.
 - **Out of scope:**
   - `FUNDING.yml`, Discussions, `ACCESSIBILITY.md`, and `VULNERABILITY_REPORT.yml`.
   - Issue and pull request templates.
   - Inventing a new contact address.
+  - Enabling private vulnerability reporting on other public repos.
 - **Done when:**
   - The four files exist in a GitHub-supported location and are on `origin/main`.
+  - `SECURITY.md` documents both the private-reporting path and the email path.
+  - Private vulnerability reporting is enabled on `.github`.
   - `README.md` lists them.
   - This phase is marked `done`.
 - **Context the next agent needs:**
   - Public contact already on the resume and GitHub profile: `a47u0905@gmail.com`.
-  - Private vulnerability reporting is public-repo only. Default `SECURITY.md` is also shown on private destination repos.
+  - Private vulnerability reporting is public-repo only and is currently disabled on `.github`. Default `SECURITY.md` is also shown on private destination repos, so the file cannot switch text by destination visibility.
   - Supported locations: root, `.github/`, or `docs/` for these four files.
   - Remaining work if this phase stops `in_progress`.
 
@@ -98,7 +105,7 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
 - **In scope:**
   - Add a bug report template, a feature request template, and `.github/ISSUE_TEMPLATE/config.yml`.
   - Add `.github/PULL_REQUEST_TEMPLATE.md`.
-  - Use default labels only: `bug` and `enhancement`.
+  - Prefer templates with no labels. If a label is set, use only default labels `bug` and `enhancement`.
 - **Out of scope:**
   - Custom labels that destination repos may not have.
   - Discussion category forms.
@@ -109,6 +116,7 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
 - **Context the next agent needs:**
   - If a destination repo defines its own valid issue templates or issue template config, none of the default issue templates apply.
   - If an issue template sets a label, that label must exist in this `.github` repo and in destination repos. Default labels `bug` and `enhancement` already exist here.
+  - `blog` already has `.github/PULL_REQUEST_TEMPLATE.md`, so it will keep its own pull request template.
   - Remaining work if this phase stops `in_progress`.
 
 ### P4 — Reusable workflow SSOT
@@ -118,8 +126,9 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
 - **In scope:**
   - Add `.github/workflows/python-ci.yml` and `.github/workflows/node-ci.yml` with `on: workflow_call`.
   - Put install and test defaults in the reusable workflows. Optional `with:` overrides only.
-  - If the matching language files are absent, succeed with a skip message.
+  - Treat Python as present when `pyproject.toml`, `requirements.txt`, `setup.py`, or `setup.cfg` exists. Treat Node as present when `package.json` exists. If the matching language files are absent, succeed with a skip message.
   - Add tiny fixtures so this repo can prove a real Python run and a real Node run.
+  - Prove skip-if-absent with a named path: a `working-directory` or fixture-path input, a second caller aimed at an empty directory, or a `workflow_dispatch` input. Record the chosen path in this file.
   - Set least-privilege `permissions` on both the reusable workflows and the local callers.
   - Same-repo proof may use `$/.github/workflows/<file>.yml`.
 - **Out of scope:**
@@ -128,7 +137,7 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
   - Requiring callers to pass install or test commands.
 - **Done when:**
   - Both reusable workflows and fixture callers are on `origin/main`.
-  - A GitHub Actions run on this repo succeeds.
+  - A GitHub Actions run on this repo succeeds for a real Python run, a real Node run, and a skip-if-absent path.
   - This phase is marked `done`.
 - **Context the next agent needs:**
   - Cross-repo callers later use `cyberpeacemaker/.github/.github/workflows/<file>.yml@main`.
@@ -146,14 +155,14 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
   - Mark the repository as a template.
   - Keep unmatched CI skipping so Python, Node, and HTML/static starters stay green.
   - In this repo's README, record the later growth rule for extra templates such as learning notes, small apps, or CTF.
-  - Generate `repo-template-check`, confirm CI can start, then delete that check repo unless the user asks to keep it.
+  - Generate `repo-template-check`, confirm a GitHub Actions run completes successfully, then delete that check repo unless the user asks to keep it.
 - **Out of scope:**
   - Copying community health files into the template.
   - Creating extra specialized templates.
   - Depending on `workflow-templates/`.
 - **Done when:**
   - `repo-template` is a public template on GitHub.
-  - A generated check repo can start CI by calling the reusable workflows.
+  - A generated check repo completes a successful Actions run by calling the reusable workflows. Skip-if-absent success is enough when the check repo has no Python or Node files.
   - The check repo is deleted unless the user asked to keep it.
   - This phase is marked `done`.
 - **Context the next agent needs:**
@@ -192,7 +201,7 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
 - **Status:** pending
 - **Objective:** Live GitHub checks show that defaults, templates, and reusable-workflow callers work, and the README records how to adopt them later.
 - **In scope:**
-  - On a repo with no local community files, such as `inf-resume` or `sn-books`, confirm default SECURITY, CONTRIBUTING, and issue and pull request templates appear.
+  - While signed in, on a repo with no local community files, such as `inf-resume` or `sn-books`, confirm default SECURITY, CONTRIBUTING, and issue and pull request templates appear. Use Community standards or the new-issue and new-pull-request forms.
   - Record known overrides, such as `blog` already having `.github/PULL_REQUEST_TEMPLATE.md`.
   - Confirm a template-generated repo's callers resolve to the reusable workflows.
   - Document how existing repos can add thin callers later.
@@ -202,20 +211,24 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
   - Rewriting specialized CI in research repos such as `inf-dns-burst-malcolm` or `inf-gemini-deep-research-crawler`.
   - Creating extra specialized templates.
 - **Done when:**
+  - The live inheritance and caller checks have been run and recorded.
   - Verification notes are in the `.github` README on `origin/main`.
   - This roadmap is marked complete.
   - This phase is marked `done`.
 - **Context the next agent needs:**
   - Inheritance and profile display require files on the public default branch.
   - If a destination repo has any issue template config, none of the default issue templates apply.
+  - Logged-out GitHub pages can hide new-issue and new-pull-request forms behind a sign-in wall.
+  - Owned forks inherit defaults unless they already ship their own files.
   - `@main` updates every caller at once. Document optional tags if a later repo needs stability.
   - Remaining work if this phase stops `in_progress`.
 
 ## Notes
 
 - `workflow-templates/` stays optional because official docs describe it as an organization feature.
-- The parent folder README at `C:\Users\ydnaa\Documents\Github\.github\README.md` is outside this git repo.
+- Local clone path is `C:\Users\ydnaa\Documents\Github\.github`. The earlier nested clone is gone.
 - Multiple GitHub template repos are a later growth path after the general template works.
+- `ROADMAP.md` is a working plan in this public repo. It is not a community health default.
 
 ## Starter prompt
 
