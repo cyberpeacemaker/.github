@@ -19,9 +19,9 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
 ## Current status
 
 - **Current phase:** `P2`
-- **Overall:** P1 is done. The public README was later shortened: keep it concise, and do not mention `ROADMAP.md` there. Next is default community health files.
-- **Last updated:** 2026-12-30 — shortened the public README and recorded that `ROADMAP.md` stays out of it.
-- **Workspace:** Public `cyberpeacemaker/.github` on `main` with `LICENSE`, shortened `README.md`, and `ROADMAP.md`. Local clone is `C:\Users\ydnaa\Documents\Github\.github`. The public README stays short and does not mention `ROADMAP.md`. The live GitHub description is `Personal-account home for default community files, issue/PR templates, and reusable workflows.` The repo is still public. The account is a personal user. The profile README already lives in `cyberpeacemaker/cyberpeacemaker`. No GitHub template repository exists. Community health files, issue templates, and reusable workflows are not added yet.
+- **Overall:** P1 is done. P2 is in progress: default community health files.
+- **Last updated:** 2026-12-30 — started P2 default community health files.
+- **Workspace:** Public `cyberpeacemaker/.github` on `main` with `LICENSE`, shortened `README.md`, and `ROADMAP.md`. Local clone is `C:\Users\ydnaa\Documents\Github\.github`. The public README stays short and does not mention `ROADMAP.md`. The live GitHub description is `Personal-account home for default community files, issue/PR templates, and reusable workflows.` The repo is still public. The account is a personal user. The profile README already lives in `cyberpeacemaker/cyberpeacemaker`. No GitHub template repository exists. Community health files are being added in P2. Issue templates and reusable workflows are not added yet.
 - **Phase count:** 7. Within the usual 3 to 7 range.
 - **If a different count is used:** Seven phases because the template repo and profile README live outside this workspace.
 
@@ -30,7 +30,7 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
 | Id | Title | Status |
 | --- | --- | --- |
 | P1 | Foundation of cyberpeacemaker/.github | done |
-| P2 | Default community health files | pending |
+| P2 | Default community health files | in_progress |
 | P3 | Issue and PR templates | pending |
 | P4 | Reusable workflow SSOT | pending |
 | P5 | One general GitHub template repository | pending |
@@ -74,7 +74,7 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
 
 ### P2 — Default community health files
 
-- **Status:** pending
+- **Status:** in_progress
 - **Objective:** Owned repos without their own community files can inherit English SECURITY, CONTRIBUTING, CODE_OF_CONDUCT, and SUPPORT defaults from this repo.
 - **In scope:**
   - Add `SECURITY.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and `SUPPORT.md` in English, in a GitHub-supported location.

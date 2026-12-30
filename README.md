@@ -23,3 +23,14 @@ These are not inherited: `LICENSE`, workflows, `dependabot.yml`, `CODEOWNERS`, a
 ## Later templates
 
 A later specialized template is a new GitHub template repository with starter files for that project type and the same thin callers. Do not copy CI logic into the template.
+
+## Community defaults
+
+Owned repositories without their own files inherit these defaults:
+
+- [SECURITY.md](SECURITY.md)
+- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
+- [SUPPORT.md](SUPPORT.md)
+
+Public contact lives in [CONTACT.md](CONTACT.md).
