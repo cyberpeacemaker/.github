@@ -2,7 +2,7 @@
 
 ## Usage questions and bugs
 
-If the repository has issues enabled, open an issue there. Include what you tried, what you expected, and what happened.
+If the repository has issues enabled, open an issue there. Prefer the issue templates when they appear.
 
 If issues are disabled, email the address in [CONTACT.md](https://github.com/cyberpeacemaker/.github/blob/main/CONTACT.md).
 

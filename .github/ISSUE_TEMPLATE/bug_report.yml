@@ -1,0 +1,51 @@
+name: Bug report
+description: Report a problem so it can be reproduced and fixed
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug.
+
+        Do not report security vulnerabilities in a public issue. Follow the [security policy](https://github.com/cyberpeacemaker/.github/blob/main/SECURITY.md).
+
+        See [CONTRIBUTING.md](https://github.com/cyberpeacemaker/.github/blob/main/CONTRIBUTING.md) for contribution guidelines.
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      description: What should have happened?
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: What actually happened?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Walk through the steps that trigger the problem.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: input
+    id: context
+    attributes:
+      label: Repository, version, or commit
+      description: Include the repository name and a version, commit, or URL if you know it.
+      placeholder: cyberpeacemaker/example @ abc1234
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Logs, screenshots, or other details that help explain the bug.
+    validations:
+      required: false
