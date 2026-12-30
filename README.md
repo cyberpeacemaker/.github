@@ -1,2 +1,3 @@
-# .github
-Default community health files, issue/PR templates, and organization profile for cyberpeacemaker.
+# README
+
+Default community health files and issue/PR templates for repositories under **cyberpeacemaker**.
