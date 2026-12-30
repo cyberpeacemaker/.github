@@ -18,10 +18,10 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
 
 ## Current status
 
-- **Current phase:** `P2`
-- **Overall:** P1 is done. P2 is in progress: default community health files.
-- **Last updated:** 2026-12-30 — started P2 default community health files.
-- **Workspace:** Public `cyberpeacemaker/.github` on `main` with `LICENSE`, shortened `README.md`, and `ROADMAP.md`. Local clone is `C:\Users\ydnaa\Documents\Github\.github`. The public README stays short and does not mention `ROADMAP.md`. The live GitHub description is `Personal-account home for default community files, issue/PR templates, and reusable workflows.` The repo is still public. The account is a personal user. The profile README already lives in `cyberpeacemaker/cyberpeacemaker`. No GitHub template repository exists. Community health files are being added in P2. Issue templates and reusable workflows are not added yet.
+- **Current phase:** `P3`
+- **Overall:** P1 and P2 are done. Default community health files are on `origin/main`. Next is issue and pull request templates.
+- **Last updated:** 2026-12-30 — finished P2 default community health files.
+- **Workspace:** Public `cyberpeacemaker/.github` on `main` with `LICENSE`, shortened `README.md`, `ROADMAP.md`, root `SECURITY.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SUPPORT.md`, `CONTACT.md`, and `scripts/update-contact-md-from-github-profile.ps1`. Local clone is `C:\Users\ydnaa\Documents\Github\.github`. The public README stays short, lists the four community files, and does not mention `ROADMAP.md`. Public contact lives in `CONTACT.md`. Private vulnerability reporting is enabled on `.github`. The live GitHub description is `Personal-account home for default community files, issue/PR templates, and reusable workflows.` The repo is still public. The account is a personal user. The profile README already lives in `cyberpeacemaker/cyberpeacemaker`. No GitHub template repository exists. Issue templates and reusable workflows are not added yet.
 - **Phase count:** 7. Within the usual 3 to 7 range.
 - **If a different count is used:** Seven phases because the template repo and profile README live outside this workspace.
 
@@ -30,7 +30,7 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
 | Id | Title | Status |
 | --- | --- | --- |
 | P1 | Foundation of cyberpeacemaker/.github | done |
-| P2 | Default community health files | in_progress |
+| P2 | Default community health files | done |
 | P3 | Issue and PR templates | pending |
 | P4 | Reusable workflow SSOT | pending |
 | P5 | One general GitHub template repository | pending |
@@ -74,7 +74,7 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
 
 ### P2 — Default community health files
 
-- **Status:** in_progress
+- **Status:** done
 - **Objective:** Owned repos without their own community files can inherit English SECURITY, CONTRIBUTING, CODE_OF_CONDUCT, and SUPPORT defaults from this repo.
 - **In scope:**
   - Add `SECURITY.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and `SUPPORT.md` in English, in a GitHub-supported location.
@@ -94,11 +94,16 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
   - `README.md` lists them.
   - This phase is marked `done`.
 - **Context the next agent needs:**
-  - Public contact already on the resume and GitHub profile: `a47u0905@gmail.com`.
-  - Private vulnerability reporting is public-repo only and is currently disabled on `.github`. Default `SECURITY.md` is also shown on private destination repos, so the file cannot switch text by destination visibility.
-  - Supported locations: root, `.github/`, or `docs/` for these four files.
-  - P1 is done. Keep the public README concise. Do not mention `ROADMAP.md` in `README.md`. P2 should list the four community files in that README after they are added.
-  - Remaining work if this phase stops `in_progress`.
+  - P2 finished on 2026-12-30. Community files landed in commit `e2d30c9` on `origin/main`.
+  - The four files are at the repository root: `SECURITY.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and `SUPPORT.md`.
+  - `CODE_OF_CONDUCT.md` is Contributor Covenant 2.1. Enforcement points at `CONTACT.md`.
+  - Public contact SSOT is `CONTACT.md`. The address came from the GitHub public profile email for `cyberpeacemaker`, currently `a47u0905@gmail.com`. `SECURITY.md`, `SUPPORT.md`, and `CODE_OF_CONDUCT.md` link to `https://github.com/cyberpeacemaker/.github/blob/main/CONTACT.md` so inherited copies still resolve. `CONTACT.md` itself is not a GitHub community health file and is not inherited.
+  - Refresh `CONTACT.md` from the GitHub public profile with `scripts/update-contact-md-from-github-profile.ps1`. Other community files do not need rewriting after that refresh. A GitHub Action was not added.
+  - `SECURITY.md` documents both private vulnerability reporting and the email path, and states that private reporting is not enabled on every repository.
+  - Private vulnerability reporting is enabled on `.github` only.
+  - `README.md` lists the four community files and `CONTACT.md`. It stays concise and does not mention `ROADMAP.md`.
+  - GitHub community profile shows Contributor Covenant and `CONTRIBUTING.md`.
+  - Remaining work if this phase stops `in_progress`: none.
 
 ### P3 — Issue and PR templates
 
@@ -116,6 +121,8 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
   - The issue templates, config, and pull request template are on `origin/main`.
   - This phase is marked `done`.
 - **Context the next agent needs:**
+  - P2 is done. Keep the public README concise. Do not mention `ROADMAP.md` in `README.md`.
+  - Default community files are at the repository root. Public contact SSOT is `CONTACT.md`.
   - If a destination repo defines its own valid issue templates or issue template config, none of the default issue templates apply.
   - If an issue template sets a label, that label must exist in this `.github` repo and in destination repos. Default labels `bug` and `enhancement` already exist here.
   - `blog` already has `.github/PULL_REQUEST_TEMPLATE.md`, so it will keep its own pull request template.
@@ -231,14 +238,15 @@ Seven phases, one session each. Phase 1 corrects this repo's README and GitHub d
 - Local clone path is `C:\Users\ydnaa\Documents\Github\.github`. The earlier nested clone is gone.
 - Multiple GitHub template repos are a later growth path after the general template works.
 - `ROADMAP.md` is a working plan used to build this repo. It is not part of the public README, and later phases must not add it there.
-- The public `README.md` should stay short: SSOT map, inheritance, what is not inherited, and the later-template rule.
+- The public `README.md` should stay short: SSOT map, inheritance, what is not inherited, the later-template rule, and the community defaults list.
+- Public contact SSOT is `CONTACT.md`. Community files link to it. Refresh it from the GitHub public profile with `scripts/update-contact-md-from-github-profile.ps1`.
 
 ## Starter prompt
 
 Copy this into the next session. Replace the goal and phase id. Do not paste the full phase brief here.
 
 ```
-Read ROADMAP.md. Goal: personal cyberpeacemaker/.github SSOT for community defaults, templates, and reusable workflows, plus one general template repo and a profile README refresh. Current phase: P2. Execute only that phase, then update ROADMAP.md before stopping.
+Read ROADMAP.md. Goal: personal cyberpeacemaker/.github SSOT for community defaults, templates, and reusable workflows, plus one general template repo and a profile README refresh. Current phase: P3. Execute only that phase, then update ROADMAP.md before stopping.
 ```
 
 When a later session continues, rewrite only the phase id (and the goal if the user changed it):
